@@ -7,7 +7,7 @@
                WP_Client wp = new WP_Client("http://localhost/wordpress/wp-json/wp/v2/");
 		try {
 			System.out.println("First Post Title: " + wp.getPosts().getPost().get(0).getTitle().getRendered());
-			System.out.println("First Post Title: " + wp.getPostById("2").getTitle().getRendered());
+			System.out.println("First Post Title: " + wp.getPostById("1").getTitle().getRendered());
 
 		} catch (Exception e) {
 			// TODO Auto-generated catch block
